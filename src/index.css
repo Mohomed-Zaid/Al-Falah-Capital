@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-white text-slate-800 antialiased; }
+  h1,h2,h3,h4 { @apply font-semibold text-slate-900; }
+}
+
+@layer components {
+  .container-px { @apply px-4 sm:px-6 lg:px-8; }
+  .card { @apply bg-white rounded-xl shadow-soft ring-1 ring-slate-950/5; }
+}
